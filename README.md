@@ -13,6 +13,7 @@ I'm Dara: doing an M.Sc. in AI and building with it in public. Come hang out in 
 | **CHECK** | [Verify before you ship: the 3-step AI-output checklist](check-verify-before-you-ship.md) |
 | **EDGE** | [Run AI on a $150 board: 3 Liquid AI d1 demos to clone](edge-liquid-d1-starter.md) |
 | **FLASH** | [DeepSeek V4.1 Flash: setup guide + price cheat sheet](flash-deepseek-setup.md) |
+| **LEAK** | [The Claude Code leak checklist: find it, fix it, check if you already leaked](leak-claude-code-secrets-checklist.md) |
 | **MEMORY** | [claude-mem setup: make Claude Code remember your project](memory-claude-mem-setup.md) |
 | **REPURPOSE** | [The repurpose prompt: 1 video → a week of content](repurpose-one-video-a-week-prompt.md) |
 | **RULES** | [Anthropic's draft AI safety bill, in plain English](rules-anthropic-safety-bill.md) |
