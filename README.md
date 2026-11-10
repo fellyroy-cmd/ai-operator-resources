@@ -20,6 +20,7 @@ I'm Dara: doing an M.Sc. in AI and building with it in public. Come hang out in 
 | **TEMPLATES** | [280+ free n8n automation templates](templates-n8n-library.md) |
 | **THINK** | [Reasoning effort in 60 seconds](think-reasoning-effort.md) |
 | **TOKENS** | [The context window: one-page cheat sheet](tokens-context-window-cheat-sheet.md) |
+| **UNSLOP** | [unslop: make your AI-built app stop looking AI-built (Mac + Windows install)](unslop-claude-skill-setup.md) |
 
 ## Starters
 
