@@ -18,6 +18,7 @@ I'm Dara: doing an M.Sc. in AI and building with it in public. Come hang out in 
 | **MEMORY** | [claude-mem setup: make Claude Code remember your project](memory-claude-mem-setup.md) |
 | **REPURPOSE** | [The repurpose prompt: 1 video → a week of content](repurpose-one-video-a-week-prompt.md) |
 | **RULES** | [Anthropic's draft AI safety bill, in plain English](rules-anthropic-safety-bill.md) |
+| **SAFETY** | [The agent safety checklist for your business: 1 rule, 3 questions, an agent card to fill in](safety-agent-checklist-for-business.md) |
 | **STAFF** | [5 free AI employees to hire first: links + 15-minute setup checklist](staff-five-free-ai-employees.md) |
 | **TEMPLATES** | [280+ free n8n automation templates](templates-n8n-library.md) |
 | **THINK** | [Reasoning effort in 60 seconds](think-reasoning-effort.md) |
